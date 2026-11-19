@@ -2,8 +2,8 @@
 
 This repository hosts the public support page and privacy policy for **Intrinsa**, an iPhone app that estimates a listed company's intrinsic value using several independent valuation methods.
 
-- **Support:** https://YOURUSERNAME.github.io/intrinsa/
-- **Privacy Policy:** https://YOURUSERNAME.github.io/intrinsa/privacy.html
+- **Support:** https://github.com/adnanaltimeemy/Intrinsa-
+- **Privacy Policy:** https://github.com/adnanaltimeemy/Intrinsa-/blob/main/privacy.html
 
 ## About Intrinsa
 
@@ -25,12 +25,13 @@ Intrinsa connects to a valuation server, using a server address and API key ente
 |------|---------|
 | `index.html` | Support page: features, getting started, methods, FAQ, troubleshooting and contact |
 | `privacy.html` | Privacy policy |
+| Intrinsa User Guide.pdf |  App User guide |
 
 Both pages are self-contained HTML. Styles and the app icon are embedded, so no build step or extra files are needed.
 
 ## Getting help
 
-For questions, bug reports or feature requests, email **support@example.com**. Please include your device model, iOS version, app version and the ticker you were valuing.
+For questions, bug reports or feature requests, email **adnanaltimeemyt@gmail****.com**. Please include your device model, iOS version, app version and the ticker you were valuing.
 
 ## Disclaimer
 
