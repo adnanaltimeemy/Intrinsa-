@@ -23,9 +23,9 @@ Intrinsa connects to a valuation server, using a server address and API key ente
 
 | File | Purpose |
 |------|---------|
-| `index.html` | Support page: features, getting started, methods, FAQ, troubleshooting and contact |
-| `privacy.html` | Privacy policy |
-| Intrinsa User Guide.pdf |  App User guide |
+| `/index.html` | Support page: features, getting started, methods, FAQ, troubleshooting and contact |
+| `/privacy.html` | Privacy policy |
+| '/Intrinsa User Guide.pdf' |  App User guide |
 
 Both pages are self-contained HTML. Styles and the app icon are embedded, so no build step or extra files are needed.
 
